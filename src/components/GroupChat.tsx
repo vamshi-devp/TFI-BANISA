@@ -63,6 +63,7 @@ export function GroupChat({
     setText('');
     // Always post into group chat. If the user has a card selected on their turn,
     // allow one-tap claiming directly from the chat input!
+    // nnbhjb
     onSendChat(trimmed);
   };
 
